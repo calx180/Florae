@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Florae — an ASCII garden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Animated ASCII art of a flower blooming" role="img"></canvas>
+
+  <header class="brand">florae <span>/ an ascii garden</span></header>
+
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+    <span class="menu-ico" aria-hidden="true"></span><span>flowers</span>
+  </button>
+
+  <aside class="menu" id="menu" aria-hidden="true" aria-label="Flowers">
+    <h2>the garden</h2>
+    <ul id="menuList"></ul>
+    <p class="menu-foot">keys &nbsp;<kbd>1</kbd>–<kbd>4</kbd> pick &nbsp;·&nbsp; <kbd>←</kbd> <kbd>→</kbd> browse &nbsp;·&nbsp; <kbd>space</kbd> replay &nbsp;·&nbsp; <kbd>m</kbd> menu</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <div class="caption" id="caption" aria-live="polite">
+    <span class="cap-num" id="capNum">01</span>
+    <span class="cap-name" id="capName"></span>
+    <em class="cap-sub" id="capSub"></em>
+  </div>
+
+  <p class="hint" id="hint">move your cursor through the petals &nbsp;·&nbsp; click to catch a gust of wind</p>
+
+  <nav class="controls" aria-label="Controls">
+    <button class="btn" id="prev" title="Previous flower (←)" aria-label="Previous flower">‹</button>
+    <button class="btn name" id="current" title="Open the flower list (m)"></button>
+    <button class="btn" id="next" title="Next flower (→)" aria-label="Next flower">›</button>
+    <span class="sep"></span>
+    <button class="btn" id="replay" title="Replay bloom (space)">↻ replay</button>
+  </nav>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
